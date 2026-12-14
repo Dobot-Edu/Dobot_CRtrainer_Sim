@@ -8,7 +8,7 @@ from isaaclab.assets import ArticulationCfg
 
 
 _PROJECT_ROOT = Path(os.environ.get("CR5_SIM_ROOT") or Path(__file__).resolve().parents[5])
-_DEFAULT_ASSET = _PROJECT_ROOT / "assets" / "robot" / "cr5a_ag95" / "usd" / "cr5a_ag95_mimic.usd"
+_DEFAULT_ASSET = _PROJECT_ROOT / "assets" / "robot" / "cr5a_ag95" / "usd" / "cr5a_ag95.usd"
 CR5A_AG95_USD_PATH = os.environ.get("CR5A_AG95_USD_PATH", str(_DEFAULT_ASSET))
 
 CR5A_HOME = [math.radians(v) for v in (88.0, -7.0, 98.0, 0.0, -90.0, -90.0)]

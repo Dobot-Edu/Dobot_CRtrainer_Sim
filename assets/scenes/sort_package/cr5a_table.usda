@@ -1,0 +1,113 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./training_env.usd@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    uniform token[] xformOpOrder = []
+
+    over "small_KLT_visual_collision_domestic"
+    {
+        float xformOp:rotateZ = -90
+        double3 xformOp:translate:placement = (0.395, -0.595, 0.9947799604415462)
+        uniform token[] xformOpOrder = ["xformOp:translate:placement", "xformOp:rotateZ"]
+    }
+
+    over "small_KLT_visual_collision_foreign"
+    {
+        float xformOp:rotateZ = -90
+        double3 xformOp:translate:placement = (0.805, -0.595, 0.9947799604415462)
+        uniform token[] xformOpOrder = ["xformOp:translate:placement", "xformOp:rotateZ"]
+    }
+
+    over "ChinaBox" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.12
+        double3 xformOp:translate:placement = (0.395, -0.97, 0.958726997767848)
+        uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+        over "cardboard_box_close"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (2.417989081473161, -1.055570620995291, 0.040113072858143806, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        over "tape"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (2.417989081473161, -1.055570620995291, 0.040113072858143806, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    over "UKBox" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.12
+        double3 xformOp:translate:placement = (0.805, -0.97, 0.958726997767848)
+        uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+        over "cardboard_box_close"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (2.4179890814731415, -1.0555706209952844, 0.04011307285815757, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        over "tape"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (2.4179890814731415, -1.0555706209952844, 0.04011307285815757, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    over "AmericaBox" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.12
+        double3 xformOp:translate:placement = (0.395, -0.82, 0.9587269977678481)
+        uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+        over "cardboard_box_close"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (0.000523000955581443, -0.02747677338434762, -0.03467701018751648, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        over "tape"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (0.000523000955581443, -0.02747677338434762, -0.03467701018751648, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    over "ChinaBox_01" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.12
+        double3 xformOp:translate:placement = (0.805, -0.82, 0.958726997767848)
+        uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+        over "cardboard_box_close"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (2.4179890814730713, -1.0555706209952995, 0.04011307285815535, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        over "tape"
+        {
+            matrix4d xformOp:transform = ( (-0.5, 6.123233995736766e-17, 0, 0), (-4.0767896263364574e-24, -3.32895135901623e-8, 0.49999999999999556, 0), (3.061616997868356e-17, 0.24999999999999778, 6.65790271803246e-8, 0), (2.4179890814730713, -1.0555706209952995, 0.04011307285815535, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+}
+

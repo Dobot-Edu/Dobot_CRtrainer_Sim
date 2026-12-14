@@ -31,8 +31,8 @@ teleop_mode = cfg["teleop_mode"]
 task = cfg["task"]
 if teleop_mode not in {"cr5a_master", "keyboard"}:
     raise SystemExit("teleop_mode must be cr5a_master or keyboard")
-if task not in {"only_robot", "pick_orange", "grasp_tube"}:
-    raise SystemExit("task must be only_robot, pick_orange or grasp_tube")
+if task not in {"only_robot", "pick_orange", "grasp_tube", "sort_package", "sort_parts", "assemble_nut", "tea_set"}:
+    raise SystemExit("task must be only_robot, pick_orange, grasp_tube, sort_package, sort_parts, assemble_nut or tea_set")
 if not isinstance(cfg["save_mode"], bool):
     raise SystemExit("save_mode must be True or False")
 dataset_layout = cfg.get("dataset_layout", "per_episode")
@@ -83,6 +83,10 @@ case "$TASK" in
   only_robot) TASK_ID="LeIsaac-CR5A-RobotOnly-v0" ;;
   pick_orange) TASK_ID="LeIsaac-CR5A-PickOrange-v0" ;;
   grasp_tube) TASK_ID="LeIsaac-CR5A-GraspTube-v0" ;;
+  sort_package) TASK_ID="LeIsaac-CR5A-SortPackage-v0" ;;
+  sort_parts) TASK_ID="LeIsaac-CR5A-SortParts-v0" ;;
+  assemble_nut) TASK_ID="LeIsaac-CR5A-AssembleNut-v0" ;;
+  tea_set) TASK_ID="LeIsaac-CR5A-TeaSet-v0" ;;
 esac
 
 ARGS=(

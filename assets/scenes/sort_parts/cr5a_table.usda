@@ -1,0 +1,223 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./training_env.usd@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "KLT_bad"
+    {
+        float3 xformOp:scale = (1.5, 0.67, 1)
+        double3 xformOp:translate = (0.395, -0.595, 0.99478)
+    }
+
+    over "KLT_good"
+    {
+        float3 xformOp:scale = (1.5, 0.67, 1)
+        double3 xformOp:translate = (0.805, -0.595, 0.99478)
+    }
+
+    over "Nova_J1_good_split"
+    {
+        double3 xformOp:translate = (0.38, -0.83, 0.9436012221839214)
+
+        over "Cube" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "Shell" (
+            prepend references = @./three_new_shells/Nova-J1-good-split.usd@
+        )
+        {
+            uniform token[] xformOpOrder = []
+
+            over "Nova_J1_split"
+            {
+                uniform token[] xformOpOrder = []
+
+                over "Nova_J1_split_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                    matrix4d xformOp:transform:aligned = ( (1.9095836023552692e-16, -1.1451592675015832e-7, -0.8599999999999923, 0), (0.86, 2.5427643712862728e-23, 1.9095836023552522e-16, 0), (0, -0.8599999999999923, 1.1451592675015832e-7, 0), (-0.0008591399341821883, -0.404784784920412, 0.11380127038983132, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:aligned"]
+                }
+            }
+        }
+    }
+
+    over "Nova_J4_good_split"
+    {
+        double3 xformOp:translate = (0.6, -1, 0.9556467063910021)
+
+        over "Cube" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "Shell" (
+            prepend references = @./three_new_shells/Nova-J4-good-split.usd@
+        )
+        {
+            uniform token[] xformOpOrder = []
+
+            over "Nova_J4_split"
+            {
+                uniform token[] xformOpOrder = []
+
+                over "Nova_J4_split_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                    matrix4d xformOp:transform:aligned = ( (0.1490422520855135, -0.8424452114584869, -0.0875926525682587, 0), (0.8462023215910554, 0.15193247049481476, -0.021404563608033684, 0), (0.03644225606608823, -0.08247781580526763, 0.8552598271126769, 0), (0.0016845020657267826, 0.0014229196422956142, -0.0016133618923806735, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:aligned"]
+                }
+            }
+        }
+    }
+
+    over "Nova_J5_good_split"
+    {
+        double3 xformOp:translate = (0.82, -0.83, 0.9544827469518677)
+
+        over "Cube" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "Shell" (
+            prepend references = @./three_new_shells/Nova-J5-good-split.usd@
+        )
+        {
+            uniform token[] xformOpOrder = []
+
+            over "Nova_J5_split"
+            {
+                uniform token[] xformOpOrder = []
+
+                over "Nova_J5_split" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                    matrix4d xformOp:transform:aligned = ( (-1.957756419646017e-8, 0.859560233484888, 0.0274991820133784, 0), (0.8599999999999949, 1.655217110682234e-8, 9.487980410017303e-8, 0), (9.430201806992516e-8, 0.02749918201338061, -0.8595602334848829, 0), (0.017104968637483328, -0.00014965045090691714, 0.00037359106104881135, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:aligned"]
+                }
+            }
+        }
+    }
+
+    over "Nova_J1_bigbad_split"
+    {
+        double3 xformOp:translate = (0.38, -1, 0.9450179035466396)
+
+        over "Cube" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "Shell" (
+            prepend references = @./three_new_shells/Nova-J1-bigbad-split.usd@
+        )
+        {
+            uniform token[] xformOpOrder = []
+
+            over "Nova_J1_split"
+            {
+                uniform token[] xformOpOrder = []
+
+                over "Nova_J1_split" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                    matrix4d xformOp:transform:aligned = ( (0.06779642758130672, -3.8557217907353444e-9, -0.8573235354329267, 0), (0.8523801821947379, -0.0922199652248919, 0.06740551175968758, 0), (-0.09193296149302649, -0.8550412142194782, -0.007269977799278106, 0), (-0.054128871979635604, -0.4041330414815407, 0.10827380898460305, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:aligned"]
+                }
+            }
+        }
+    }
+
+    over "Nova_J4_bigbad_split"
+    {
+        double3 xformOp:translate = (0.6, -0.83, 0.9550495355757327)
+
+        over "Cube" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "Shell" (
+            prepend references = @./three_new_shells/Nova-J4-bigbad-split.usd@
+        )
+        {
+            uniform token[] xformOpOrder = []
+
+            over "Nova_J4_split"
+            {
+                uniform token[] xformOpOrder = []
+
+                over "Nova_J4_split" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                    matrix4d xformOp:transform:aligned = ( (-0.8588285373339992, 0, -0.04487252456396742, 0), (0, 0.86, 0, 0), (0.04487252456396742, 0, -0.8588285373339992, 0), (0.00041950684598564617, 0.00045150123536586914, -0.0006760796898603177, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:aligned"]
+                }
+            }
+        }
+    }
+
+    over "Nova_J5_bigbad_split"
+    {
+        double3 xformOp:translate = (0.82, -1, 0.9559950338627271)
+
+        over "Cube" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "Shell" (
+            prepend references = @./three_new_shells/Nova-J5-bigbad-split.usd@
+        )
+        {
+            uniform token[] xformOpOrder = []
+
+            over "Mesh"
+            {
+                uniform token[] xformOpOrder = []
+
+                over "Mesh_Data" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                    matrix4d xformOp:transform:aligned = ( (0.86, 0, 0, 0), (0, -0.04619454860863982, 0.8587584431485049, 0), (0, -0.8587584431485049, -0.04619454860863982, 0), (-0, 0.03847458856619712, -1.04265582780458, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:aligned"]
+                }
+            }
+        }
+    }
+}
+

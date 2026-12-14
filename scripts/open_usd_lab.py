@@ -12,9 +12,7 @@ simulation_app = app_launcher.app
 
 from omni.usd import get_context
 
-usd_path = Path(
-    "/home/dobot/dsw_ws/CR5_Sim/assets/robot/cr5a_ag95/usd/cr5a_ag95_mimic.usd"
-).resolve()
+usd_path = Path(__file__).resolve().parents[1] / "assets/robot/cr5a_ag95/usd/cr5a_ag95.usd"
 
 print(f"Opening USD: {usd_path}")
 get_context().open_stage(str(usd_path))

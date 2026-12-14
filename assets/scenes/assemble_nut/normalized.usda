@@ -1,0 +1,119 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./training_env.usd@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    double3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    over "nut"
+    {
+        uniform token[] xformOpOrder = []
+
+        over "factory_nut_loose"
+        {
+            float xformOp:rotateZ:grasp = 90
+            double3 xformOp:translate:placement = (0.405, -0.91, 0.9439000004023314)
+            uniform token[] xformOpOrder = ["xformOp:translate:placement", "xformOp:rotateZ:grasp"]
+
+            over "visuals"
+            {
+                bool physics:collisionEnabled = 0
+                matrix4d xformOp:transform:centered = ( (2.25, 0, 0, 0), (0, 2.25, 0, 0), (0, 0, 3, 0), (0.00044999923557043076, 0, -0.0494999997317791, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+
+            over "collisions"
+            {
+                matrix4d xformOp:transform:centered = ( (2.25, 0, 0, 0), (0, 2.25, 0, 0), (0, 0, 3, 0), (0.00044999923557043076, 0, -0.0494999997317791, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+        }
+
+        over "factory_nut_loose_01"
+        {
+            float xformOp:rotateZ:grasp = 90
+            double3 xformOp:translate:placement = (0.6, -0.91, 0.9439000004023314)
+            uniform token[] xformOpOrder = ["xformOp:translate:placement", "xformOp:rotateZ:grasp"]
+
+            over "visuals"
+            {
+                bool physics:collisionEnabled = 0
+                matrix4d xformOp:transform:centered = ( (2.25, 0, 0, 0), (0, 2.25, 0, 0), (0, 0, 3, 0), (0.00044999923557043076, 0, -0.0494999997317791, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+
+            over "collisions"
+            {
+                matrix4d xformOp:transform:centered = ( (2.25, 0, 0, 0), (0, 2.25, 0, 0), (0, 0, 3, 0), (0.00044999923557043076, 0, -0.0494999997317791, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+        }
+
+        over "factory_nut_loose_02"
+        {
+            float xformOp:rotateZ:grasp = 90
+            double3 xformOp:translate:placement = (0.795, -0.91, 0.9439000004023314)
+            uniform token[] xformOpOrder = ["xformOp:translate:placement", "xformOp:rotateZ:grasp"]
+
+            over "visuals"
+            {
+                bool physics:collisionEnabled = 0
+                matrix4d xformOp:transform:centered = ( (2.25, 0, 0, 0), (0, 2.25, 0, 0), (0, 0, 3, 0), (0.00044999923557043076, 0, -0.0494999997317791, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+
+            over "collisions"
+            {
+                matrix4d xformOp:transform:centered = ( (2.25, 0, 0, 0), (0, 2.25, 0, 0), (0, 0, 3, 0), (0.00044999923557043076, 0, -0.0494999997317791, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+        }
+    }
+
+    over "bearingset"
+    {
+        uniform token[] xformOpOrder = []
+
+        over "bearingset" (
+            delete apiSchemas = ["PhysicsRigidBodyAPI"]
+        )
+        {
+            double3 xformOp:translate:placement = (0.6, -0.635, 0.967643796500484)
+            uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+            over "Cube"
+            {
+                matrix4d xformOp:transform:centered = ( (0.26333792150079316, 0, 0, 0), (0, -1.1933801220588695e-10, 0.003486505880894429, 0), (0, -0.049256817836662754, -1.6859890472081498e-9, 0), (0, 0, -0.04255728893360053, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+
+            over "Cylinder2"
+            {
+                matrix4d xformOp:transform:centered = ( (0.010500000044703483, 0, 0, 0), (0, -0.010500000044703434, 1.038759886532937e-9, 0), (0, -4.20943036169315e-9, -0.04254979380603239, 0), (-0.1878035622009362, 0.0020999984326721677, 0.003494001655691692, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+
+            over "Cylinder3"
+            {
+                matrix4d xformOp:transform:centered = ( (0.010500000044703483, 0, 0, 0), (0, -0.010500000044703434, 1.038759886532937e-9, 0), (0, -4.20943036169315e-9, -0.04254979380603239, 0), (0.19840288094113068, 0.0020999984326721677, 0.003494001655691692, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+
+            over "Cylinder1"
+            {
+                matrix4d xformOp:transform:centered = ( (0.010500000044703483, 0, 0, 0), (0, -0.010500000044703434, 1.038759886532937e-9, 0), (0, -4.20943036169315e-9, -0.04254979380603239, 0), (0, 0.0020999984326721677, 0.003494001655691692, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+            }
+        }
+    }
+}
+

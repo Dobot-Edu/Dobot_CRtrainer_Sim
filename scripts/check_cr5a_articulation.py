@@ -11,7 +11,7 @@ from isaaclab.app import AppLauncher
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_USD = PROJECT_ROOT / "assets" / "robot" / "cr5a_ag95" / "usd" / "cr5a_ag95_mimic.usd"
+DEFAULT_USD = PROJECT_ROOT / "assets" / "robot" / "cr5a_ag95" / "usd" / "cr5a_ag95.usd"
 
 parser = argparse.ArgumentParser(description="CR5A articulation smoke test")
 parser.add_argument("--usd_path", type=Path, default=DEFAULT_USD)

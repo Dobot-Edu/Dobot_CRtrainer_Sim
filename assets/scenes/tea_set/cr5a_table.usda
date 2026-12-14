@@ -1,0 +1,543 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./training_env.usd@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    double3 xformOp:translate:placement = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+    over "teaset"
+    {
+        quatf xformOp:orient = (1, 0, 0, 0)
+        float3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0)
+        double3 xformOp:translate:placement = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+        over "teaset"
+        {
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0)
+            double3 xformOp:translate:placement = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+            over "teapot"
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                double3 xformOp:translate:placement = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "lid" (
+                    prepend apiSchemas = ["PhysicsMassAPI"]
+                )
+                {
+                    float physics:mass = 0.065
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.995, -0.78, 0.956196233167729)
+                    double3 xformOp:translate:placement = (0.995, -0.78, 0.956196233167729)
+                    uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                    over "object_45"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.15625447824688443, -0.013880513759025714, -0.09401978000628364, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+                }
+
+                over "body" (
+                    prepend apiSchemas = ["PhysicsMassAPI"]
+                )
+                {
+                    float physics:mass = 0.22
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.766, -0.744, 0.9970525470298374)
+                    double3 xformOp:translate:placement = (0.766, -0.744, 0.9970525470298374)
+                    uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                    over "object_29"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_30"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_31"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_32"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_33"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_34"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_35"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_36"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_37"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_38"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_39"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_40"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_41"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_42"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_43"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_44"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_46"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_47"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_48"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_49"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+
+                    over "object_50"
+                    {
+                        matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.14665635996262916, -0.013880503760241691, -0.03470151966971288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                    }
+                }
+            }
+
+            over "cup_1" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.055
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.375, -0.96, 0.9427424588080797)
+                double3 xformOp:translate:placement = (0.375, -0.96, 0.9427424588080797)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_3"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.0960112808054081, -0.10786095109654523, -0.018278969389653635, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_4"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.0960112808054081, -0.10786095109654523, -0.018278969389653635, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_5"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.0960112808054081, -0.10786095109654523, -0.018278969389653635, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "cup_2" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.055
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.525, -0.96, 0.942742457500701)
+                double3 xformOp:translate:placement = (0.525, -0.96, 0.942742457500701)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_6"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.11660714894064172, -0.05178050289511507, -0.018364890882659968, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_7"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.11660714894064172, -0.05178050289511507, -0.018364890882659968, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_8"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.11660714894064172, -0.05178050289511507, -0.018364890882659968, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "cup_3" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.055
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.675, -0.96, 0.9427424587903147)
+                double3 xformOp:translate:placement = (0.675, -0.96, 0.9427424587903147)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_9"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.16420536058253887, -0.12417020948696811, -0.01830698562884399, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_10"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.16420536058253887, -0.12417020948696811, -0.01830698562884399, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_11"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.16420536058253887, -0.12417020948696811, -0.01830698562884399, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "cup_4" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.055
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.825, -0.96, 0.9427424575032978)
+                double3 xformOp:translate:placement = (0.825, -0.96, 0.9427424575032978)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_12"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.18386027637205427, -0.058800428901883306, -0.018364889707709206, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_13"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.18386027637205427, -0.058800428901883306, -0.018364889707709206, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_14"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.18386027637205427, -0.058800428901883306, -0.018364889707709206, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "tweezers" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.03
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.18, -0.963, 0.9370911155032406)
+                double3 xformOp:translate:placement = (0.18, -0.963, 0.9370911155032406)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_23"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.0005851870011955541, -0.002899730186009996, 0.0026924194587568794, 0), (0.003807774868895297, -0.00032763626364397467, -0.0011804687825068918, 0), (0.0010762937523555725, 0.0027357304046646005, 0.00271244768273095, 0), (-0.3152459987196739, 0.13012621817887549, -0.0046780300736065095, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "teaknife" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.035
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (1.025, -0.963, 0.9259640510422835)
+                double3 xformOp:translate:placement = (1.025, -0.963, 0.9259640510422835)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_24"
+                {
+                    matrix4d xformOp:transform:centered = ( (-0.0006773035266789024, -0.0031029628093238565, 0.0024316420905675642, 0), (0.000518560526561949, 0.00237570583972671, 0.003176022396536065, 0), (-0.003907986237560029, 0.0008530211527036613, 2.11766376827156e-11, 0), (0.11792847479609081, -0.03685733816479986, -0.11327315703774962, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "bigcup" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.105
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.995, -0.61, 0.9621493636712968)
+                double3 xformOp:translate:placement = (0.995, -0.61, 0.9621493636712968)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_27"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.28233663755577787, -0.04857394253733595, -0.03773052832858942, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_26"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.28233663755577787, -0.04857394253733595, -0.03773052832858942, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_25"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.28233663755577787, -0.04857394253733595, -0.03773052832858942, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "toolholder"
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.815, -0.61, 1.0224239809687314)
+                double3 xformOp:translate:placement = (0.815, -0.61, 1.0224239809687314)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_17"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.03409711236781687, -0.10040704094229531, -0.062464594238899385, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_18"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.03409711236781687, -0.10040704094229531, -0.062464594238899385, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_16"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.03409711236781687, -0.10040704094229531, -0.062464594238899385, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_20"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.03409711236781687, -0.10040704094229531, -0.062464594238899385, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_21"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.03409711236781687, -0.10040704094229531, -0.062464594238899385, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_19"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.03409711236781687, -0.10040704094229531, -0.062464594238899385, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_15"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (-0.03409711236781687, -0.10040704094229531, -0.062464594238899385, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "teaholder" (
+                prepend apiSchemas = ["PhysicsMassAPI"]
+            )
+            {
+                float physics:mass = 0.16
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.18, -0.755, 0.9425857978305785)
+                double3 xformOp:translate:placement = (0.18, -0.755, 0.9425857978305785)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_22"
+                {
+                    matrix4d xformOp:transform:centered = ( (-0.00035648764400508266, -0.0008166931277646579, -0.0038994782233847856, 0), (-0.00004802241605799045, 0.003915653721154318, -0.0008156906910617287, 0), (0.003983793660212101, -0.000025880320531004665, -0.0003587754197008955, 0), (-0.12314804262983214, -0.18277101467278714, 0.3739416871687281, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "teapet"
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.6, -0.593, 0.9812138815252714)
+                double3 xformOp:translate:placement = (0.6, -0.593, 0.9812138815252714)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_1"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.020917189161085203, -0.005404251158244444, -0.021230863696253655, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_2"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.020917189161085203, -0.005404251158244444, -0.021230863696253655, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+
+            over "teatable"
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.6, -0.68, 0.940489820044634)
+                double3 xformOp:translate:placement = (0.6, -0.68, 0.940489820044634)
+                uniform token[] xformOpOrder = ["xformOp:translate:placement"]
+
+                over "object_28"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_47"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_48"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_49"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_50"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_51"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_52"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_53"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_54"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+
+                over "object_55"
+                {
+                    matrix4d xformOp:transform:centered = ( (0.004000000189989805, 0, 0, 0), (0, 0.004000000189989749, -6.69546416359152e-10, 0), (0, 6.69546416359152e-10, 0.004000000189989749, 0), (0.04195141800821034, -0.06650805282299127, 0.01888980733053265, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform:centered"]
+                }
+            }
+        }
+    }
+}
+

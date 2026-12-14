@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@./training_env.usd@]
+)
+over "World" {
+    over "rack" {
+        double3 xformOp:translate:tableLift = (0, 0, 0.011)
+        uniform token[] xformOpOrder = ["xformOp:translate:tableLift", "xformOp:translate", "xformOp:orient", "xformOp:scale", "xformOp:rotateX:unitsResolve", "xformOp:scale:unitsResolve"]
+    }
+}

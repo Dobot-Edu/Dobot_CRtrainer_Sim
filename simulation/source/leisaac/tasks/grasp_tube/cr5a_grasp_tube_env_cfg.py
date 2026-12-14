@@ -23,11 +23,11 @@ from leisaac.utils.general_assets import parse_usd_and_create_subassets
 from . import mdp
 
 
-TUBE_USD_PATH = str(Path(ASSETS_ROOT) / "scenes" / "grasp_tube" / "training_env.usd")
+TUBE_USD_PATH = str(Path(ASSETS_ROOT) / "scenes" / "grasp_tube" / "cr5a_table.usda")
 TUBE_NAMES = ("newTube_01", "newTube_02", "newTube_03")
 TASK_OBJECT_NAMES = (*TUBE_NAMES, "rack")
 OBJECT_OFFSET = (-0.08114, 0.13, -0.01572)
-SCENE_HEIGHT = 0.8
+SCENE_HEIGHT = 0.820  # The USD layer adds another 11 mm to the rack.
 SCENE_Y_OFFSET = -0.50
 
 

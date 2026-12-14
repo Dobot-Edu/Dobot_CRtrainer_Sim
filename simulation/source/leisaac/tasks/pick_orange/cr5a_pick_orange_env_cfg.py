@@ -52,7 +52,7 @@ class CR5APickOrangeSceneCfg(SingleArmTaskSceneCfg):
         ],
     )
 
-    # Reuse the two Camera prims authored in cr5a_ag95_mimic.usd.  With
+    # Reuse the two Camera prims authored in cr5a_ag95.usd.  With
     # spawn=None Isaac Lab creates render products for the existing cameras
     # without replacing their authored transforms or lens parameters.
     wrist = TiledCameraCfg(
